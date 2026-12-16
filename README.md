@@ -1,4 +1,4 @@
-# Desafio DIO: Testes de Força Bruta com Kali Linux e Medusa
+# Testes de Força Bruta com Kali Linux e Medusa
 
 Neste repositório está a documentação do meu projeto prático sobre testes de intrusão e ataques de força bruta.
 <br>
