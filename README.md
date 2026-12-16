@@ -70,7 +70,7 @@ Entender como o ataque funciona deixa claro o que precisa ser feito para protege
 
 O primeiro passo é exigir políticas de senhas fortes e eliminar qualquer credencial padrão de fábrica.
 
-Além disso, é fundamental configurar o bloqueio temporário de contas ou de endereços IP após poucas tentativas falhas, o que pode ser feito no Linux usando ferramentas como o Fail2Ban para monitorar os logs e barrar o atacante automaticamente.
+Além disso, configurar o bloqueio temporário de contas ou de endereços IP após poucas tentativas falhas, o que pode ser feito no Linux usando ferramentas como o Fail2Ban para monitorar os logs e barrar o atacante automaticamente.
 
 Também faz muita diferença ativar a autenticação multifator (MFA), pois mesmo que uma senha vaze ou seja descoberta, o invasor não consegue entrar sem o segundo fator.
 
@@ -79,5 +79,3 @@ Em formulários web, adicionar um CAPTCHA após alguns erros já quebra a automa
 Por fim, serviços inseguros e antigos devem ser desativados ou substituídos, trocando o FTP tradicional por SFTP e desabilitando versões antigas do protocolo SMB.
 Conclusão
 Realizar esse laboratório consolidou na prática como ferramentas automatizadas exploram configurações padrão e senhas fracas em questão de segundos.
-
-Ficou evidente que a segurança de um sistema depende muito do básico bem feito, unindo boas políticas de senhas, monitoramento constante de logs e limitação nas tentativas de autenticação.
