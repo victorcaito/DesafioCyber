@@ -92,7 +92,7 @@ Realizar esse laboratório consolidou na prática como ferramentas automatizadas
 <hr>
 
 
-# Entendendo Ransomware, Keylogger e Medidas de Defesa
+# Ransomware, Keylogger e Medidas de Defesa
 
 Neste repositório está a documentação do meu estudo sobre o funcionamento de duas das ameaças digitais mais comuns atualmente: Ransomware e Keylogger.
 <br>
@@ -100,7 +100,7 @@ O objetivo foi compreender de forma teorica como esses malwares atuam, como expl
 
 <hr>
 
-## Entendendo o Ransomware
+## Ransomware
 
 O ransomware é um tipo de malware projetado para bloquear o acesso aos arquivos ou ao sistema da vítima, geralmente utilizando criptografia forte para tornar os dados ilegíveis.
 <br>
@@ -112,7 +112,7 @@ No estudo desse tema, analisei o conceito de criptografia simétrica com bibliot
 
 <hr>
 
-## Entendendo o Keylogger
+## Keylogger
 
 O keylogger é uma ferramenta de monitoramento que registra tudo o que é digitado no teclado, salvando essas informações em arquivos locais ou enviando os dados para um servidor remoto.
 <br>
@@ -122,7 +122,7 @@ Em análises defensivas, fica claro que o risco maior não está apenas na captu
 
 <hr>
 
-## Estratégias de Prevenção e Defesa
+## Prevenção e Defesa
 
 Compreender o comportamento dessas ameaças mostra que a proteção precisa ser feita em camadas, combinando ferramentas técnicas e conscientização humana.
 <br>
