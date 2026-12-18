@@ -79,3 +79,61 @@ Em formulários web, adicionar um CAPTCHA após alguns erros já quebra a automa
 Por fim, serviços inseguros e antigos devem ser desativados ou substituídos, trocando o FTP tradicional por SFTP e desabilitando versões antigas do protocolo SMB.
 Conclusão
 Realizar esse laboratório consolidou na prática como ferramentas automatizadas exploram configurações padrão e senhas fracas em questão de segundos.
+
+
+<hr>
+<hr>
+
+
+# Desafio DIO: Entendendo Ransomware, Keylogger e Medidas de Defesa
+
+Neste repositório está a documentação do meu estudo sobre o funcionamento de duas das ameaças digitais mais comuns atualmente: Ransomware e Keylogger.
+<br>
+O objetivo foi compreender de forma conceitual como esses malwares atuam, como exploram falhas humanas e técnicas, e principalmente como aplicar boas práticas de defesa para mitigar esses riscos no dia a dia.
+
+<hr>
+
+## Entendendo o Ransomware
+
+O ransomware é um tipo de malware projetado para bloquear o acesso aos arquivos ou ao sistema da vítima, geralmente utilizando criptografia forte para tornar os dados ilegíveis.
+<br>
+Em um ataque real, o invasor costuma entrar no ambiente por meio de phishing, anexos maliciosos ou vulnerabilidades sem correção, e em seguida executa a criptografia dos arquivos locais e de rede.
+<br>
+Após o bloqueio, é exibida uma mensagem de resgate exigindo um pagamento para liberar a chave de descriptografia.
+<br>
+No estudo desse tema, analisei o conceito de criptografia simétrica com bibliotecas como a `cryptography` (Fernet) em Python, que mostra como a segurança dos dados depende inteiramente da proteção e do gerenciamento correto das chaves.
+
+<hr>
+
+## Entendendo o Keylogger
+
+O keylogger é uma ferramenta de monitoramento que registra tudo o que é digitado no teclado, salvando essas informações em arquivos locais ou enviando os dados para um servidor remoto.
+<br>
+Esse tipo de ameaça é muito usado para roubo de credenciais, senhas bancárias e mensagens privadas, pois opera de forma silenciosa em segundo plano enquanto a vítima utiliza o computador normalmente.
+<br>
+Em análises defensivas, fica claro que o risco maior não está apenas na captura das teclas, mas na etapa de exfiltração dos dados, quando as informações coletadas tentam sair da rede sem que o usuário ou o sistema de segurança percebam.
+
+<hr>
+
+## Estratégias de Prevenção e Defesa
+
+Compreender o comportamento dessas ameaças mostra que a proteção precisa ser feita em camadas, combinando ferramentas técnicas e conscientização humana.
+<br>
+Manter backups regulares e isolados da rede (como em nuvem ou discos externos desconectados) é a forma mais eficiente de recuperar dados em caso de ataque de ransomware sem precisar ceder a extorsões.
+<br>
+O uso de antivírus atualizado e soluções de EDR ajuda a identificar comportamentos suspeitos, como processos tentando alterar muitos arquivos rapidamente ou capturando eventos de teclado de forma indevida.
+<br>
+Configurar firewalls para monitorar e bloquear conexões de saída não autorizadas também dificulta que malwares consigam enviar dados roubados para fora do ambiente.
+<br>
+O uso de sandboxing permite testar arquivos e programas desconhecidos em um ambiente isolado antes de executá-los no sistema principal.
+<br>
+Por fim, a conscientização do usuário continua sendo essencial, já que grande parte das infecções começa com cliques em links falsos, downloads de fontes não confiáveis ou abertura de anexos suspeitos.
+
+<hr>
+
+## Conclusão
+
+Estudar a teoria por trás do ransomware e do keylogger reforçou a importância de pensar em segurança de forma preventiva.
+<br>
+Mais do que entender como os ataques são estruturados, o principal aprendizado desse desafio é perceber que rotinas simples como backups frequentes, atualizações de sistema, controle de permissões e atenção redobrada ao navegar fazem toda a diferença para evitar prejuízos reais.
+
