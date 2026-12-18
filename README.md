@@ -85,11 +85,11 @@ Realizar esse laboratório consolidou na prática como ferramentas automatizadas
 <hr>
 
 
-# Desafio DIO: Entendendo Ransomware, Keylogger e Medidas de Defesa
+# Entendendo Ransomware, Keylogger e Medidas de Defesa
 
 Neste repositório está a documentação do meu estudo sobre o funcionamento de duas das ameaças digitais mais comuns atualmente: Ransomware e Keylogger.
 <br>
-O objetivo foi compreender de forma conceitual como esses malwares atuam, como exploram falhas humanas e técnicas, e principalmente como aplicar boas práticas de defesa para mitigar esses riscos no dia a dia.
+O objetivo foi compreender de forma teorica como esses malwares atuam, como exploram falhas humanas e técnicas, e principalmente como aplicar boas práticas de defesa para mitigar esses riscos no dia a dia.
 
 <hr>
 
@@ -131,9 +131,24 @@ Por fim, a conscientização do usuário continua sendo essencial, já que grand
 
 <hr>
 
-## Conclusão
+## Exemplo 1: Criptografia e Descriptografia com Fernet
 
-Estudar a teoria por trás do ransomware e do keylogger reforçou a importância de pensar em segurança de forma preventiva.
+Para entender na prática o conceito de criptografia simétrica usado tanto em sistemas seguros quanto em simulações de laboratório, fiz um teste simples com a biblioteca `cryptography` (módulo Fernet).
 <br>
-Mais do que entender como os ataques são estruturados, o principal aprendizado desse desafio é perceber que rotinas simples como backups frequentes, atualizações de sistema, controle de permissões e atenção redobrada ao navegar fazem toda a diferença para evitar prejuízos reais.
+Primeiro gerei uma chave e testei a criptografia e a descriptografia de uma mensagem em memória.
+<br><br>
+
+```python
+from cryptography.fernet import Fernet
+
+chave = Fernet.generate_key()
+cipher = Fernet(chave)
+
+mensagem = b"Arquivo de teste para estudo de criptografia"
+criptografada = cipher.encrypt(mensagem)
+descriptografada = cipher.decrypt(criptografada)
+
+print("Original:", mensagem.decode())
+print("Criptografada:", criptografada.decode())
+print("Descriptografada:", descriptografada.decode())
 
